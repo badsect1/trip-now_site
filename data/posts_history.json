@@ -1,5 +1,22 @@
 [
   {
+    "id": 389,
+    "title": "[테슬라 연대기] HW4와 HW3의 자율주행 성능 격차: 테슬라 오너를 위한 기술적 분석과 선택 가이드",
+    "slug": "tesla-hardware-4-vs-hw3-performance-analysis-guide",
+    "category_id": 212,
+    "category_name": "FSD & 자율주행",
+    "url": "https://trip-now.kr/tesla-hardware-4-vs-hw3-performance-analysis-guide/",
+    "tags": [
+      "테슬라",
+      "HW4",
+      "HW3",
+      "FSD",
+      "자율주행"
+    ],
+    "published_at": "2026-11-29T05:34:26.046Z",
+    "date_formatted": "2026년 11월 29일"
+  },
+  {
     "id": 388,
     "title": "[테슬라 연대기] 테슬라 모델 2의 등장을 앞둔 기가팩토리의 생산 패러다임 변화: 언박스드 프로세스 심층 분석",
     "slug": "tesla-model-2-unboxed-manufacturing-strategy-analysis",
