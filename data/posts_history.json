@@ -1,5 +1,22 @@
 [
   {
+    "id": 400,
+    "title": "[테슬라 연대기] 테슬라 FSD V15의 귀가 기능과 로보택시 승용 자율주행의 경제적 임팩트",
+    "slug": "tesla-fsd-v15-return-feature-robotaxi-economic-impact",
+    "category_id": 215,
+    "category_name": "로보택시 & 미래 비전",
+    "url": "https://trip-now.kr/tesla-fsd-v15-return-feature-robotaxi-economic-impact/",
+    "tags": [
+      "테슬라",
+      "FSD V15",
+      "로보택시",
+      "사이버캡",
+      "자율주행"
+    ],
+    "published_at": "2026-12-10T12:56:53.609Z",
+    "date_formatted": "2026년 12월 10일"
+  },
+  {
     "id": 399,
     "title": "[테슬라 연대기] 테슬라 4680 배터리 건식 전극 공정의 기술적 난제와 제조 원가 50% 절감 로드맵",
     "slug": "tesla-4680-dry-electrode-manufacturing-cost-innovation",
