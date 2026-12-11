@@ -1,5 +1,22 @@
 [
   {
+    "id": 401,
+    "title": "[테슬라 연대기] 4680 배터리 건식 전극 공정의 기술적 난제와 제조 원가 50% 절감 로드맵",
+    "slug": "tesla-4680-dry-electrode-manufacturing-analysis",
+    "category_id": 214,
+    "category_name": "배터리 & 슈퍼차저",
+    "url": "https://trip-now.kr/tesla-4680-dry-electrode-manufacturing-analysis/",
+    "tags": [
+      "테슬라",
+      "4680배터리",
+      "건식전극공정",
+      "전기차원가",
+      "배터리혁신"
+    ],
+    "published_at": "2026-12-11T13:38:23.340Z",
+    "date_formatted": "2026년 12월 11일"
+  },
+  {
     "id": 400,
     "title": "[테슬라 연대기] 테슬라 FSD V15의 귀가 기능과 로보택시 승용 자율주행의 경제적 임팩트",
     "slug": "tesla-fsd-v15-return-feature-robotaxi-economic-impact",
