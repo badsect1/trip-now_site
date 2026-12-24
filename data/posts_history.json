@@ -1,5 +1,22 @@
 [
   {
+    "id": 412,
+    "title": "[테슬라 연대기] 로보택시의 서막: 사이버캡(Cybercab)의 유도 충전 기술과 운영 경제성 심층 분석",
+    "slug": "tesla-cybercab-inductive-charging-and-operational-economics-analysis",
+    "category_id": 215,
+    "category_name": "로보택시 & 미래 비전",
+    "url": "https://trip-now.kr/tesla-cybercab-inductive-charging-and-operational-economics-analysis/",
+    "tags": [
+      "테슬라",
+      "사이버캡",
+      "로보택시",
+      "유도충전",
+      "자율주행"
+    ],
+    "published_at": "2026-12-24T18:40:19.552Z",
+    "date_formatted": "2026년 12월 25일"
+  },
+  {
     "id": 411,
     "title": "[테슬라 연대기] 휴머노이드 로봇 옵티머스 2세대와 기가팩토리 무인 생산의 미래",
     "slug": "tesla-optimus-gen2-gigafactory-autonomous-manufacturing",
