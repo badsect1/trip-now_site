@@ -1,5 +1,22 @@
 [
   {
+    "id": 415,
+    "title": "[테슬라 연대기] 테슬라 모델 3·Y 하이랜드·주니퍼의 LFP vs NCM 배터리 심층 분석: 겨울철 전비와 장기 내구성을 중심으로",
+    "slug": "tesla-model-3-highland-model-y-juniper-lfp-ncm-battery-analysis",
+    "category_id": 213,
+    "category_name": "모델별 심층 가이드",
+    "url": "https://trip-now.kr/tesla-model-3-highland-model-y-juniper-lfp-ncm-battery-analysis/",
+    "tags": [
+      "테슬라",
+      "모델3하이랜드",
+      "모델Y주니퍼",
+      "LFP배터리",
+      "NCM배터리"
+    ],
+    "published_at": "2026-12-25T19:00:28.791Z",
+    "date_formatted": "2026년 12월 26일"
+  },
+  {
     "id": 414,
     "title": "[테슬라 연대기] 4680 배터리 건식 전극 공정의 실체: 제조 혁명과 원가 절감의 마스터플랜",
     "slug": "tesla-4680-dry-electrode-manufacturing-revolution",
