@@ -1,5 +1,21 @@
 [
   {
+    "id": 423,
+    "title": "[테슬라 연대기] 테슬라 하드웨어 4.0(HW4) vs HW3: 자율주행 성능의 임계점과 오너의 선택 기준",
+    "slug": "tesla-hardware-4-vs-hw3-autonomous-performance-analysis",
+    "category_id": 212,
+    "category_name": "FSD & 자율주행",
+    "url": "https://trip-now.kr/tesla-hardware-4-vs-hw3-autonomous-performance-analysis/",
+    "tags": [
+      "테슬라",
+      "전기차",
+      "자율주행",
+      "모빌리티"
+    ],
+    "published_at": "2026-12-28T16:27:38.534Z",
+    "date_formatted": "2026년 12월 29일"
+  },
+  {
     "id": 422,
     "title": "[테슬라 연대기] 로보티즈와 휴머노이드의 결합: 기가팩토리 무인화의 미래와 경제적 가치",
     "slug": "tesla-robotis-humanoid-gigafactory-automation-future",
