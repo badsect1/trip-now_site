@@ -1,5 +1,22 @@
 [
   {
+    "id": 424,
+    "title": "[테슬라 연대기] 북미 충전 표준(NACS)의 대통합: 슈퍼차저 V4와 현대·포드·GM 연합이 만드는 에너지 생태계",
+    "slug": "tesla-nacs-supercharger-v4-ecosystem-analysis",
+    "category_id": 214,
+    "category_name": "배터리 & 슈퍼차저",
+    "url": "https://trip-now.kr/tesla-nacs-supercharger-v4-ecosystem-analysis/",
+    "tags": [
+      "테슬라",
+      "슈퍼차저",
+      "NACS",
+      "전기차충전",
+      "전기차인프라"
+    ],
+    "published_at": "2026-12-28T22:20:35.077Z",
+    "date_formatted": "2026년 12월 29일"
+  },
+  {
     "id": 423,
     "title": "[테슬라 연대기] 테슬라 하드웨어 4.0(HW4) vs HW3: 자율주행 성능의 임계점과 오너의 선택 기준",
     "slug": "tesla-hardware-4-vs-hw3-autonomous-performance-analysis",
